@@ -6,7 +6,6 @@ variable "subnet_az" {}
 variable "subnet_tag" {}
 variable "igw_tag" {}
 variable "rt_cidr_block" {}
-variable "rt_tag" {}
 variable "ec2_az" {}
 variable "ec2_type" {}
 variable "key_name" {}
